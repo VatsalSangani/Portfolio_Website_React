@@ -17,7 +17,8 @@ dist-ssr/
 
 # Environment variables
 .env
-.env.* # in case you have multiple env files like .env.development
+# Also ignore variants such as .env.development and .env.production
+.env.*
 
 # Vite cache
 .vite/

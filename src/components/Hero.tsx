@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Github as GitHub, Linkedin, Mail } from 'lucide-react';
+import { Github as GitHub, Linkedin, Mail, Download } from 'lucide-react';
 import { useAnalytics } from '../contexts/AnalyticsContext';
 
 const Hero: React.FC = () => {
@@ -55,7 +55,7 @@ const Hero: React.FC = () => {
           >
             <span className="gradient-text block leading-tight">Hi, I'm Vatsal  Sangani</span>
             <span className="text-2xl md:text-3xl block mt-3 text-gray-700 dark:text-gray-300">
-              Machine Learning Engineer & Data Scientist
+              AI/ML Engineer
             </span>
           </motion.h1>
 
@@ -63,9 +63,9 @@ const Hero: React.FC = () => {
             className="text-lg md:text-xl text-gray-600 dark:text-gray-400 mb-8"
             variants={itemVariants}
           >
-            I transform complex data into meaningful solutions through machine learning, 
-            data science, and software development. Passionate about innovation and 
-            building intelligent systems that solve real-world problems.
+            I build production AI systems that actually work in the real world, not just notebooks and demos.
+            Specialised in LangGraph multi-agent orchestration, RAG pipelines, and FastAPI backend development,
+            deployed on AWS with full observability and CI/CD.
           </motion.p>
 
           <motion.div 
@@ -80,11 +80,14 @@ const Hero: React.FC = () => {
               View My Projects
             </a>
             <a 
-              href="#contact" 
-              className="btn btn-outline"
-              onClick={() => trackEvent('Button', 'Click', 'Contact Me')}
+              href="https://drive.google.com/file/d/1rdJ4fMyqOJ7ReySor_xk1WbCtUDCimK2/view?usp=sharing"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-outline inline-flex items-center"
+              onClick={() => trackEvent('Button', 'Click', 'Download CV')}
             >
-              Contact Me
+              <Download size={18} className="mr-2" />
+              Download CV
             </a>
           </motion.div>
 

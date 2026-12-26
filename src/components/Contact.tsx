@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Mail, MapPin } from 'lucide-react';
+import { Mail, MapPin, Linkedin, Github as GitHub } from 'lucide-react';
 import { useAnalytics } from '../contexts/AnalyticsContext';
 
 const Contact: React.FC = () => {
@@ -54,8 +54,44 @@ const Contact: React.FC = () => {
               <div>
                 <p className="text-lg font-semibold mb-1">Location</p>
                 <p className="text-white/80">
-                  London, United Kingdom
+                  Mumbai, India
                 </p>
+              </div>
+            </div>
+
+            <div className="flex items-start">
+              <div className="mr-4 bg-white/20 p-3 rounded-full">
+                <Linkedin size={24} />
+              </div>
+              <div>
+                <p className="text-lg font-semibold mb-1">LinkedIn</p>
+                <a 
+                  href="https://linkedin.com/in/vats-sangani"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-white/80 hover:text-white transition-colors"
+                  onClick={() => trackEvent('Contact', 'Click', 'LinkedIn')}
+                >
+                  linkedin.com/in/vats-sangani
+                </a>
+              </div>
+            </div>
+
+            <div className="flex items-start">
+              <div className="mr-4 bg-white/20 p-3 rounded-full">
+                <GitHub size={24} />
+              </div>
+              <div>
+                <p className="text-lg font-semibold mb-1">GitHub</p>
+                <a 
+                  href="https://github.com/VatsalSangani"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-white/80 hover:text-white transition-colors"
+                  onClick={() => trackEvent('Contact', 'Click', 'GitHub')}
+                >
+                  github.com/VatsalSangani
+                </a>
               </div>
             </div>
           </div>

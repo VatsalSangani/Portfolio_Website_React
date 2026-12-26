@@ -29,8 +29,7 @@ const Footer: React.FC = () => {
           <div className="text-center mb-8">
             <h2 className="text-2xl font-bold gradient-text mb-2">Vatsal Sangani</h2>
             <p className="text-gray-400 max-w-md mx-auto">
-              Combining the art of design with the science of programming to create
-              innovative solutions for complex problems.
+              Building AI systems that work in the real world.
             </p>
           </div>
           

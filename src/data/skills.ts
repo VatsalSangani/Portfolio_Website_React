@@ -40,7 +40,32 @@ export const skills: Skill[] = [
     icon: 'smartphone',
     category: 'frameworks'
   },
+  {
+    id: 'LangGraph',
+    name: 'LangGraph',
+    icon: 'server',
+    category: 'frameworks'
+  },
+  {
+    id: 'fastapi',
+    name: 'FastAPI',
+    icon: 'server',
+    category: 'frameworks'
+  },
+  {
+    id: 'langchain',
+    name: 'LangChain',
+    icon: 'server',
+    category: 'frameworks'
+  },
+  {
+    id: 'langsmith',
+    name: 'LangSmith',
+    icon: 'server',
+    category: 'frameworks'
+  },
   
+
   // Data Science & ML
   {
     id: 'tensorflow',
@@ -61,6 +86,12 @@ export const skills: Skill[] = [
     category: 'ml'
   },
   {
+    id: 'xgboost',
+    name: 'XGBoost',
+    icon: 'brain',
+    category: 'ml'
+  },
+  {
     id: 'pandas',
     name: 'Pandas',
     icon: 'table',
@@ -77,13 +108,13 @@ export const skills: Skill[] = [
   {
     id: 'tableau',
     name: 'Tableau',
-    icon: 'bar-chart',
+    icon: 'barChart',
     category: 'data'
   },
   {
     id: 'powerbi',
     name: 'Power BI',
-    icon: 'bar-chart',
+    icon: 'barChart',
     category: 'data'
   },
   
@@ -97,6 +128,12 @@ export const skills: Skill[] = [
   {
     id: 'postgresql',
     name: 'PostgreSQL',
+    icon: 'database',
+    category: 'data'
+  },
+  {
+    id: 'pinecone',
+    name: 'Pinecone',
     icon: 'database',
     category: 'data'
   },
@@ -121,18 +158,13 @@ export const skills: Skill[] = [
     icon: 'box',
     category: 'tools'
   },
-  {
-    id: 'kubernetes',
-    name: 'Kubernetes',
-    icon: 'codesandbox',
-    category: 'tools'
-  },
+ 
   
   // Tools
   {
     id: 'git',
     name: 'Git',
-    icon: 'git-branch',
+    icon: 'gitBranch',
     category: 'tools'
   },
   {
@@ -144,7 +176,9 @@ export const skills: Skill[] = [
   {
     id: 'jupyter',
     name: 'Jupyter',
-    icon: 'book-open',
+    icon: 'bookOpen',
     category: 'tools'
-  }
+  },
+  
+
 ];

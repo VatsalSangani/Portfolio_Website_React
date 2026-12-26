@@ -19,8 +19,7 @@ const Experience: React.FC = () => {
             <span className="gradient-text">Professional Experience</span>
           </h2>
           <p className="text-lg text-gray-600 dark:text-gray-400 max-w-3xl mx-auto">
-            My professional journey spans across in software development &
-            data science.
+            My work across AI, machine learning and data.
           </p>
         </motion.div>
 
@@ -99,7 +98,7 @@ const Experience: React.FC = () => {
             <span className="gradient-text">Academic Experience</span>
           </h2>
           <p className="text-lg text-gray-600 dark:text-gray-400 max-w-3xl mx-auto">
-            My academic journey spans across in software development, Data Science and Machine Learning.
+            My studies in computer science and IT.
           </p>
         </motion.div>
         {/* Timeline */}

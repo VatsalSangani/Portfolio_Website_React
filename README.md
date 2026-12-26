@@ -22,7 +22,7 @@ npm install
 npm run dev
 ```
 
-The site runs at http://localhost:5173/.
+The site runs at https://www.vatsalsangani.in/
 
 | Command | What it does |
 |---|---|
